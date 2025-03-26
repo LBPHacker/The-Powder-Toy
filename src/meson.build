@@ -248,3 +248,5 @@ common_files += configure_file(
 	output: 'Config.h',
 	configuration: conf_data
 )
+
+subdir('Powder')

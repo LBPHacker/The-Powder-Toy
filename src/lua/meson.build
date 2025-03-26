@@ -1,28 +1,28 @@
 luaconsole_files = files(
-	'LuaButton.cpp',
+#	'LuaButton.cpp', # TODO-REDO_UI-LUA
 	'LuaBz2.cpp',
-	'LuaCheckbox.cpp',
+#	'LuaCheckbox.cpp', # TODO-REDO_UI-LUA
 	'LuaCompat.cpp',
-	'LuaComponent.cpp',
+#	'LuaComponent.cpp', # TODO-REDO_UI-LUA
 	'LuaElements.cpp',
 	'LuaEvent.cpp',
 	'LuaFileSystem.cpp',
 	'LuaGraphics.cpp',
 	'LuaHttp.cpp',
 	'LuaInterface.cpp',
-	'LuaLabel.cpp',
+#	'LuaLabel.cpp', # TODO-REDO_UI-LUA
 	'LuaMisc.cpp',
 	'LuaPlatform.cpp',
-	'LuaProgressBar.cpp',
+#	'LuaProgressBar.cpp', # TODO-REDO_UI-LUA
 	'LuaRenderer.cpp',
 	'LuaScriptInterface.cpp',
 	'LuaSimulation.cpp',
-	'LuaSlider.cpp',
+#	'LuaSlider.cpp', # TODO-REDO_UI-LUA
 	'LuaSocket.cpp',
 	'LuaSmartRef.cpp',
-	'LuaTextbox.cpp',
+#	'LuaTextbox.cpp', # TODO-REDO_UI-LUA
 	'LuaTools.cpp',
-	'LuaWindow.cpp',
+#	'LuaWindow.cpp', # TODO-REDO_UI-LUA
 )
 if lua_variant != 'luajit'
 	luaconsole_files += files(

@@ -10,16 +10,7 @@
 #include "gui/WindowFrameOps.h"
 #include <climits>
 #include "FpsLimit.h"
-
-struct RefreshRateDefault
-{
-	int value = 60;
-};
-struct RefreshRateQueried
-{
-	int value;
-};
-using RefreshRate = std::variant<RefreshRateDefault, RefreshRateQueried>;
+#include "RefreshRate.h"
 
 class Graphics;
 namespace ui
