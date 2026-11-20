@@ -425,7 +425,7 @@ namespace Powder::Activity
 				switch (event.key.keysym.sym)
 				{
 				case SDLK_F1:
-					Log("nyi"); // TODO-REDO_UI
+					PushMessage("DEFAULT_LANG_ONLINEBROWSER_SEARCHHELP"_St(), "DEFAULT_LANG_ONLINEBROWSER_SEARCHHELPCONTENT"_St(), MessageDialogFlags::wide, nullptr);
 					break;
 				}
 			}

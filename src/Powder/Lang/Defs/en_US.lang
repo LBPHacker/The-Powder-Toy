@@ -245,6 +245,7 @@ DEFAULT_LANG_ONLINEBROWSER_PERIOD_THISWEEK    simple "This week"
 DEFAULT_LANG_ONLINEBROWSER_PERIOD_THISYEAR    simple "This year"
 DEFAULT_LANG_ONLINEBROWSER_PERIOD_TODAY       simple "Today"
 DEFAULT_LANG_ONLINEBROWSER_POPULARTAGS        simple "Popular tags"
+DEFAULT_LANG_ONLINEBROWSER_SEARCHHELP         simple "Search help" # see DEFAULT_LANG_ONLINEBROWSER_SEARCHHELPCONTENT below
 DEFAULT_LANG_ONLINEBROWSER_SORT_BYDATE        simple "By date"
 DEFAULT_LANG_ONLINEBROWSER_SORT_BYVOTES       simple "By votes"
 DEFAULT_LANG_ONLINEBROWSER_TAGS               simple "Tags"
@@ -734,3 +735,28 @@ DEFAULT_WL_POWDR  simple "Allows powders, blocks all other particles."
 DEFAULT_WL_STASIS simple "Freezes particles inside the wall in place until powered."
 DEFAULT_WL_STRM   simple "Streamline. Creates a line that follows air movement."
 DEFAULT_WL_WALL   simple "Basic wall, blocks everything."
+
+DEFAULT_LANG_ONLINEBROWSER_SEARCHHELPCONTENT simple
+"Type in the search bar to begin automatically searching save titles and tags. Search terms are ORed together.
+
+Sorting: click the \bt\"By Votes\"\bw / \bt\"By Date\"\bw buttons to change the order saves are displayed in
+Categories: If you're logged in, use \bt\"My Own\"\bw to view only your own saves, or click the Star icon to view your favorited saves
+Date Range: Click the dropdown to the right of the search box to select the date range for your search
+
+Special search terms:
+ - \btid:#######\bw - search by save id
+ - \bthistory:#######\bw - see previous versions for a save id
+ - \btuser:XXXXXX\bw - search for saves by a specific user
+ - \btbefore:YYYY-MM-DD\bw - all saves originally created before a certain date. Month and Day portions are both optional
+ - \btafter:YYYY-MM-DD\bw - all saves originally created after a certain date. Month and Day portions are both optional
+
+Advanced search:
+ - start a search with \bt~\bw to do an advanced search. This search works across save titles, descriptions, usernames, and tags, rather than only save titles and tags. It also concatenates search terms with AND instead of OR.
+ - use \bt|\bw to OR together search terms, for example \bg~bomb | nuke | explosive\bw
+ - use \bt!\bw to negate terms, for example \bg~city !destroyable !desert\bw
+ - use \bt\"\bw to create multi-word search terms, for example \bg~\"power plant\" uran | plut | polo\bw
+ - use \bt\@title\bw to limit search to only save titles, for example \bg~\@title subframe\bw
+ - use \bt\@description\bw to limit search to only save descriptions, for example \bg~\@description \"No description provided\"\bw
+ - use \bt\@user\bw to limit search to only specific users, for example \bg~\@user 117n00b | Catelite | Fluttershy \@title laser\bw
+ - use \bt\@tags\bw to limit search to just save tags, for example \bg~\@tags resistcup \@title printer | \@description spider before:2024-06\bw
+ - parenthesis can be used to further complicate your searches. For example: \bg~(\@user MG99 \@description complete) | (\@user goglesq \@tags tutorial)\bw"
